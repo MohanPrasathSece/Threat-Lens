@@ -1,5 +1,5 @@
 import { useAppStore } from './store';
-import { ParsedVulnerability } from './parser';
+import type { ParsedVulnerability } from './parser';
 
 export interface AIResponse {
   summary: string;

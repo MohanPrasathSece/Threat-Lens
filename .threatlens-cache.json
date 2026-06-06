@@ -1,0 +1,21 @@
+{
+  "CVE-2021-44228": {
+    "cwe": "CWE-502",
+    "publishedDate": "2021-12-10",
+    "attackVector": "Network"
+  },
+  "CVE-2020-1472": {
+    "cwe": "CWE-306",
+    "publishedDate": "2020-08-11",
+    "attackVector": "Network"
+  },
+  "CVE-2019-11510": {
+    "cwe": "CWE-20",
+    "publishedDate": "2019-05-23",
+    "attackVector": "Network"
+  },
+  "CVE-2023-23397": {},
+  "CVE-2017-0144": {},
+  "CVE-2021-34527": {},
+  "CVE-2014-0160": {}
+}

@@ -1,0 +1,11 @@
+CVE,CVSS,Severity,Host,Protocol,Port,PluginName,Synopsis,Description
+CVE-2021-44228,10.0,Critical,10.0.0.5,TCP,8080,Apache Log4j RCE,Remote code execution,Apache Log4j2 JNDI features do not protect against attacker controlled LDAP and other JNDI related endpoints.
+CVE-2023-23397,9.8,High,192.168.1.12,TCP,443,Microsoft Outlook EoP,Elevation of Privilege,Microsoft Outlook Elevation of Privilege Vulnerability allows attackers to steal NTLM hashes.
+CVE-2021-34527,8.8,High,10.0.0.8,TCP,445,PrintNightmare,Remote code execution,Windows Print Spooler Remote Code Execution Vulnerability.
+CVE-2020-1472,10.0,Critical,10.0.0.2,TCP,135,Zerologon,Elevation of Privilege,An elevation of privilege vulnerability exists when an attacker establishes a vulnerable Netlogon secure channel connection to a domain controller.
+N/A,5.3,Medium,192.168.1.50,TCP,22,SSH Weak MAC Algorithms,Weak cryptography,The remote SSH server is configured to use weak MAC algorithms.
+CVE-2014-0160,7.5,High,10.0.1.15,TCP,443,Heartbleed,Information Disclosure,The TLS implementation in OpenSSL allows remote attackers to read memory.
+CVE-2017-0144,9.3,Critical,10.0.0.100,TCP,445,EternalBlue,Remote code execution,SMBv1 server in Microsoft Windows allows remote attackers to execute arbitrary code.
+N/A,3.5,Low,192.168.2.10,TCP,80,HTTP Server Header Disclosure,Information Disclosure,The web server exposes its version in the HTTP Server header.
+N/A,4.0,Medium,10.0.1.20,TCP,3306,MySQL Default Credentials,Authentication Bypass,The MySQL server is configured with default or blank credentials.
+CVE-2019-11510,10.0,Critical,192.168.1.1,TCP,443,Pulse Secure VPN Arbitrary File Reading,Information Disclosure,Pulse Secure VPN allows unauthenticated remote attackers to read arbitrary files.

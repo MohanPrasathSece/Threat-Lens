@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-bg: #000000;
+  --color-cyber-card: #09090b;
+  --color-cyber-border: #27272a;
+  --color-cyber-accent: #e4e4e7;
+  --color-cyber-critical: #ef4444;
+  --color-cyber-high: #f97316;
+  --color-cyber-medium: #eab308;
+  --color-cyber-low: #22c55e;
+  --color-cyber-text: #ffffff;
+  --color-cyber-muted: #a1a1aa;
+
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-glow: glow 2s ease-in-out infinite alternate;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    background-color: var(--color-cyber-bg);
+    color: var(--color-cyber-text);
+  }
+  
+  body {
+    @apply bg-cyber-bg text-cyber-text antialiased selection:bg-white selection:text-black m-0 font-sans tracking-wide;
+  }
+
+  /* Extreme Glassmorphism Utilities */
+  .glass-card {
+    @apply relative overflow-hidden bg-white/[0.01] backdrop-blur-3xl border border-white/[0.08] transition-all duration-500;
+  }
+  
+  .glass-input {
+    @apply bg-transparent border-b border-white/[0.2] focus:border-white focus:outline-none focus:ring-0 text-white placeholder:text-cyber-muted transition-all px-0 py-2 rounded-none;
+  }
+  
+  /* Minimal Badges */
+  .badge-critical {
+    @apply bg-cyber-critical/10 text-cyber-critical border border-cyber-critical/20 px-2 py-0.5 rounded text-[10px] font-bold tracking-widest uppercase;
+  }
+  
+  .badge-high {
+    @apply bg-cyber-high/10 text-cyber-high border border-cyber-high/20 px-2 py-0.5 rounded text-[10px] font-bold tracking-widest uppercase;
+  }
+  
+  .badge-medium {
+    @apply bg-cyber-medium/10 text-cyber-medium border border-cyber-medium/20 px-2 py-0.5 rounded text-[10px] font-bold tracking-widest uppercase;
+  }
+  
+  .badge-low {
+    @apply bg-cyber-low/10 text-cyber-low border border-cyber-low/20 px-2 py-0.5 rounded text-[10px] font-bold tracking-widest uppercase;
+  }
+
+  /* Scrollbar styles */
+  ::-webkit-scrollbar {
+    width: 2px;
+    height: 2px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-white/[0.2] hover:bg-white/[0.4] transition-colors;
+  }
+}
